@@ -1,0 +1,172 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    padding: 10px;
+}
+
+.header-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30px;
+    margin-right: 30px;
+    font-weight: bold;
+
+    position: relative;
+    top: 20px;
+}
+
+.custom-header {
+    height: 100px;
+    background: #fff;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 0 30px;
+}
+
+.header-link {
+    color: black;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.home-logo {
+    width: 150px;
+    height: 150px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30px;
+    margin-right: 300px;
+    font-weight: bold;
+
+    position: relative;
+    top: 20px;
+}
+
+.home-custom-header {
+    height: 150px;
+    background: #fff;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 0 30px;
+}
+
+.achtergrond-foto {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 40%;
+    height: auto;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.deelnemers {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.deelnemer {
+    padding: 30px 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.deelnemer img {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 8px;
+}
+
+.deelnemer:hover {
+    transform: translateY(-4px);
+    transition: .2s ease;
+}
+
+.name {
+    font-weight: 600;
+    background-color: white;
+    padding: 3px;
+    word-break: break-word;
+    line-height: 1.2;
+}
+
+.searchbar {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 30px;
+    padding: 6px 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 6px 10px;
+    font-size: 16px;
+    background: transparent;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.search-btn img {
+    display: block;
+}
+
+.search-btn:focus {
+    outline: none;
+}
+
+.profiel {
+    padding: 30px 0;
+    background: none;
+    border: none;
+}
+
+.profiel img {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 8px;
+}
+
+.btn-icon {
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+}
+
+.btn-icon img {
+    max-width: 70%;
+}
+
+.my-form {
+    border-radius: 20px;
+}
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>doneer</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="header-wrap">
+        <img class="logo" src="media/logo.gif" alt="logo van het GLR"></img>
+
+        <header class="custom-header">
+            <nav>
+                <a class="header-link" href="overzicht.html">Bekijk alle studenten</a>
+                <a class="header-link" href="index.html">Home</a>
+            </nav>
+        </header>
+    </div>
+    <main class="position-relative d-flex justify-content-center align-items-center" style="min-height: calc(100vh - 100px);">
+        <section class="my-form container my-5">
+            <h1>Doneer nu!</h1>
+            <form class="bg-white p-4 rounded shadow">    
+                <div class="row">
+
+                    <div class="col-md-6 mb-4">
+                        <label for="naam" class="form-label">Naam</label>
+                        <input type="text" class="form-control" id="naam" name="naam">
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" name="email">
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label for="student" class="form-label">Student</label>
+                        <input type="text" class="form-control" id="student" name="student">
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label for="donatie" class="form-label">Donatie</label>
+                        <select class="form-control" id="donatie" name="donatie">
+                            <option value="">Kies een bedrag</option>
+                            <option value="5">5</option>
+                            <option value="10">10</option>
+                            <option value="15">15</option>
+                            <option value="25">25</option>
+                            <option value="50">50</option>
+                            <option value="75">75</option>
+                            <option value="100">100</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 d-flex justify-content-end">
+                        <button type="submit" class="btn btn-dark px-4 py-2 rounded-pill">
+                            Verstuur
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+        </section>
+
+    </main>
+</body>
+</html>
